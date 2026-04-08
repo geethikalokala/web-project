@@ -1,0 +1,268 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+    scroll-padding-top:120px;
+}
+body{
+    width:100%;
+    height:100vh;
+    background-color: white;
+  
+    
+}
+ .hero-section{
+    width:100%;
+    height:500px;
+    background-color: aquamarine;
+    margin:20px;
+    margin-top: 90px;
+    
+    
+ }
+.header{
+    width:100%;
+    height:15%;
+    background-color: brown;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 50px;
+    position: fixed;
+    top:0;
+    left:0;
+
+ }
+ .header .title {
+    font-style: italic;
+    font-size: 40px;
+    
+}
+.header h2 span{
+    color:whitesmoke;
+    
+    
+}
+.header .links{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap:30px;
+    
+}
+.header .links a{
+    text-decoration: none;
+    color:white;
+    transition: all ease-in 150ms;
+    border-radius: 5px;
+    font-size: 25px;
+    gap:25px;
+    position:relative;
+    
+}
+.header .links a::after{
+    content:'';
+    position: absolute;
+    left:0;
+    bottom:-8px;
+    width:0%;
+    height:4px;
+    background:yellowgreen;
+    border-radius:3px;
+    transition:all ease-in 0.3s;
+
+}
+.header .links a:hover:after{
+    width:100%;
+}
+.hero-section .lower {
+    width:100%;
+    display:flex;
+    align-items: center;
+     gap:30px;
+
+   
+}
+.hero-section .lower .left {
+    width:50%;
+    padding-top: 50px;
+    padding-left: 15px;
+    
+}
+.hero-section .lower .left p{
+    margin-bottom: 15px;
+}
+.hero-section .lower .left h3{
+    width:15%;
+    border:3px ,solid white;
+    border-width: 2px;
+    background-color: blue;
+    margin-top: 40px;
+}
+.hero-section .lower .right{
+    width:50%;
+}
+.hero-section .lower .right img{
+    width:100%;
+    padding: 20px;
+    
+}
+.container{
+    margin-top: 90px;
+    width:100%;
+    background-color:hsl(0, 0%, 93%);
+    padding-left: 10px;
+    padding-right: 10px;
+    
+}
+.container .title h2{
+    width:100%;
+    height:20px;
+    display: flex;
+    align-items:center;
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+.container .card-container1{
+    width:100%;
+    padding: 20px 5%;
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    padding:2px;
+    border-color: black;
+    border-radius:0.25em;
+    gap:1.25em;
+}
+.container .card-container1 img{
+    width:50%;
+    height:60;
+   object-fit: contain;
+   padding-bottom: 20px;
+   
+   
+}
+.container .card-container1 .details h3{
+    width:50%;
+    font-weight: 300px;
+    display:flex;
+    align-items:start;
+    flex-direction: column;
+}
+.container .card-container1 .details h4{
+    width:50%;
+
+    font-weight: 100px;
+    padding:5px;
+    display:flex;
+    align-items:start;
+    flex-direction: column;
+}
+
+
+.container .card-container1 .details p{
+    width:80%;
+    height:80px;
+    font-style: italic;
+    font-weight: 500px;
+}
+
+
+
+.footer{
+    margin-top: 90px;
+    width:100%;
+    height:300px;
+    background-color: black;
+    display:flex;
+    align-items: center;
+    gap:5px;
+    color:white;
+    margin:20px;
+}
+.footer .col-3 {
+    width:35%;
+    height: 80%;
+
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap:5px;
+    margin:10px;
+}
+.footer .col-2 {
+    width:20%;
+    height:80%;
+   
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    margin:5px;
+}
+.footer .col-3 ul li{
+    list-style: none;
+}
+.footer .col-2 ul li{
+    list-style: none;
+}
+
+
+.box{
+    width:100%;
+    padding: 25px 5%;
+    background-color:lightskyblue
+ 
+}
+.box .title{
+    width:100%;
+    height: 7pxpx;
+    font-weight: 550;
+    font-style: italic;
+    font-size: 30px;
+    text-decoration-color:white;
+    display:flex;
+    align-items: center;
+   
+   
+}
+.box .box-1{
+    width:100%;
+    display:flex;
+    align-items: center;
+    justify-content: start;
+    border-radius: 5px;
+    border:2px solid black ;
+    background: white;
+    gap:15x;
+    padding: 20px 5%;
+    
+}
+.box .box-1 .card{
+    width:45%;
+    height: 450px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    gap:20px;
+    border:5px solid blueviolet;
+    border-radius: 7px;
+    cursor: pointer;
+    object-fit: cover;
+    background: lightpink;  
+}
+
+.box .box-1 .card img{
+    width: 100%;
+    height: 200px;
+    background: white;
+    object-fit: contain;
+}
+
+
+
+
